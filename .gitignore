@@ -1,0 +1,7 @@
+# secrets and local state
+makefun-keypair.json
+wallet.json
+credentials
+transcripts.tar.gz
+node_modules/
+_out/
